@@ -5,10 +5,6 @@ namespace Indodana;
 use Indodana\Utils\Validator\Validator;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @runTestsInSeparateProcesses
- * @preserveGlobalState disabled
- */
 final class IndonesianPostalCodeTest extends TestCase {
     public function testValidPostalCode() {
         $input = [

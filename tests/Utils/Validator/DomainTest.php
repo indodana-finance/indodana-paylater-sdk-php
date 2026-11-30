@@ -5,10 +5,6 @@ namespace Indodana;
 use Indodana\Utils\Validator\Validator;
 use PHPUnit\Framework\TestCase;
 
-/**
- * @runTestsInSeparateProcesses
- * @preserveGlobalState disabled
- */
 final class DomainTest extends TestCase {
     public function testValidUrl() {
         $input = [
